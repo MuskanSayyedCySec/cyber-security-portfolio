@@ -1,6 +1,6 @@
 # Cyber Security Portfolio
 
-MSc Cyber Security student with hands on experience across offensive security, network defence, software testing, and digital forensics. Below is a summary of projects I have worked on, what each one involved, and the skills it shows.
+MSc Cyber Security student with hands on experience across offensive security, network defence, software testing, security governance and digital forensics. Below is a summary of projects I have worked on, what each one involved, and the skills it shows.
 
 ## Web Application Security Testing
 
