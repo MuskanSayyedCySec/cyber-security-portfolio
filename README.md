@@ -68,4 +68,3 @@ Skills: governance, risk and compliance (GRC), Cyber Essentials, risk communicat
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/muskan-sayyed-cybersec/
-- Email: muskansayed19@gmail.com
