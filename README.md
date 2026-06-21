@@ -56,18 +56,16 @@ Skills: malware analysis, threat research, MITRE ATT&CK, forensics, technical wr
 
 ## Security Management
 
-A consultancy style project where my team advised the board of a fast growing technology startup on why cyber security needs to be treated as a strategic business concern rather than a purely technical one. The company had scaled quickly from a handful of staff to an international customer base across the telecoms, financial, and security sectors, which raised its risk and governance exposure. From this project I learnt to:
+From this project I learnt to:
 
-
-Translate cyber security risk into business language a non technical board understands, linking it to governance, reputation, financial loss, and regulatory exposure
-Build the case for systematic adoption of the UK government's Cyber Essentials scheme, explaining its five core controls and how each one reduces real business risk
-Argue that compliance is a baseline and not a ceiling, and that board level responsibility extends beyond any single framework to a wider and constantly evolving threat landscape
-Connect security decisions to business growth, third party and cloud service risk, and board level accountability
-
+- Translate cyber security risk into business language a non technical board understands, linking it to governance, reputation, financial loss, and regulatory exposure
+- Build the case for systematic adoption of the UK government's Cyber Essentials scheme, explaining its five core controls and how each one reduces real business risk
+- Argue that compliance is a baseline and not a ceiling, and that board level responsibility extends beyond any single framework to a wider and constantly evolving threat landscape
+- Connect security decisions to business growth, third party and cloud service risk, and board level accountability
 
 Skills: governance, risk and compliance (GRC), Cyber Essentials, risk communication, security strategy, board level advisory.
 
 ## Contact
 
-- LinkedIn: [(https://www.linkedin.com/in/muskan-sayyed-cybersec/)](https://www.linkedin.com/in/muskan-sayyed-cybersec/)
-- Email: [(muskansayed19@gmail.com)](muskansayed19@gmail.com)
+- LinkedIn: https://www.linkedin.com/in/muskan-sayyed-cybersec/
+- Email: muskansayed19@gmail.com
