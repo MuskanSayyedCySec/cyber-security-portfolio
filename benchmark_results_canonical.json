@@ -1,0 +1,83 @@
+[
+  {
+    "scheme": "Ed25519 (baseline)",
+    "public_key_size_bytes": 32,
+    "signature_size_bytes": 64,
+    "total_signature_overhead_bytes": 192,
+    "total_bundle_auth_overhead_bytes": 224,
+    "keygen_ms": {
+      "mean": 0.0309,
+      "median": 0.0267,
+      "stdev": 0.0449
+    },
+    "sign_3x_ms": {
+      "mean": 0.0725,
+      "median": 0.0706,
+      "stdev": 0.005
+    },
+    "verify_3x_ms": {
+      "mean": 0.2182,
+      "median": 0.2128,
+      "stdev": 0.0198
+    },
+    "total_auth_ms": {
+      "mean": 0.3221,
+      "median": 0.3134,
+      "stdev": 0.051
+    }
+  },
+  {
+    "scheme": "ML-DSA-65 (Dilithium3)",
+    "public_key_size_bytes": 1952,
+    "signature_size_bytes": 3309,
+    "total_signature_overhead_bytes": 9927,
+    "total_bundle_auth_overhead_bytes": 11879,
+    "keygen_ms": {
+      "mean": 0.1643,
+      "median": 0.1597,
+      "stdev": 0.0142
+    },
+    "sign_3x_ms": {
+      "mean": 1.1668,
+      "median": 1.0819,
+      "stdev": 0.404
+    },
+    "verify_3x_ms": {
+      "mean": 0.3185,
+      "median": 0.3117,
+      "stdev": 0.0445
+    },
+    "total_auth_ms": {
+      "mean": 1.6503,
+      "median": 1.56,
+      "stdev": 0.4105
+    }
+  },
+  {
+    "scheme": "Falcon-512",
+    "public_key_size_bytes": 897,
+    "signature_size_bytes": 752,
+    "total_signature_overhead_bytes": 2256,
+    "total_bundle_auth_overhead_bytes": 3153,
+    "keygen_ms": {
+      "mean": 10.5059,
+      "median": 9.5809,
+      "stdev": 3.1724
+    },
+    "sign_3x_ms": {
+      "mean": 8.8757,
+      "median": 8.7592,
+      "stdev": 0.4054
+    },
+    "verify_3x_ms": {
+      "mean": 0.0984,
+      "median": 0.092,
+      "stdev": 0.0311
+    },
+    "total_auth_ms": {
+      "mean": 19.4818,
+      "median": 18.5114,
+      "stdev": 3.2468
+    }
+  }
+]
